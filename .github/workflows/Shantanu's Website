@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shantanu Singh Tomar | Risk & IT Audit Professional</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Inter', sans-serif;
+}
+body{
+    background:#f5f7fa;
+    color:#1a1a1a;
+    line-height:1.6;
+}
+header{
+    background:#0a1f44;
+    color:white;
+    padding:60px 20px;
+    text-align:center;
+}
+header h1{
+    font-size:42px;
+    font-weight:700;
+}
+header p{
+    margin-top:15px;
+    font-size:18px;
+    font-weight:300;
+}
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:12px 25px;
+    background:white;
+    color:#0a1f44;
+    text-decoration:none;
+    font-weight:600;
+    border-radius:5px;
+}
+section{
+    max-width:1100px;
+    margin:auto;
+    padding:60px 20px;
+}
+h2{
+    font-size:28px;
+    margin-bottom:25px;
+    color:#0a1f44;
+}
+.card{
+    background:white;
+    padding:25px;
+    border-radius:8px;
+    margin-bottom:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.05);
+}
+.skills span{
+    display:inline-block;
+    background:#0a1f44;
+    color:white;
+    padding:8px 14px;
+    margin:6px;
+    border-radius:20px;
+    font-size:14px;
+}
+footer{
+    background:#0a1f44;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+a{
+    color:#0a1f44;
+    text-decoration:none;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Shantanu Singh Tomar</h1>
+    <p>Risk Management | Internal Audit | ITGC | IFC | SAP S/4HANA</p>
+    <a href="#contact" class="btn">Contact Me</a>
+</header>
+
+<section>
+    <h2>Profile Summary</h2>
+    <div class="card">
+        Risk and Internal Audit professional with experience in IFC, process audits, and ITGC-related 
+        risk assessment across cement and infrastructure industries. 
+        Specialized in SAP S/4HANA data analytics, RCM development, control testing, 
+        and executive reporting. Identified critical IT control vulnerabilities 
+        impacting governance and compliance.
+    </div>
+</section>
+
+<section>
+    <h2>Professional Experience</h2>
+    <div class="card">
+        <h3>Grant Thornton Bharat LLP — Senior Associate (GRO)</h3>
+        <p><strong>July 2025 – Present</strong></p>
+        <ul>
+            <li>Led internal audits for UltraTech Cement, Adani Cement & KEC International.</li>
+            <li>Performed risk-based audits across P2P, O2C, Inventory, Hire-to-Retire, Production & Finance.</li>
+            <li>Extracted SAP S/4HANA data (T-codes) to identify duplicate payments and control gaps.</li>
+            <li>Developed Risk Control Matrices (RCM) and tested IFC controls.</li>
+            <li>Identified ITGC vulnerabilities including biometric admin override risks.</li>
+            <li>Prepared executive audit reports and presented findings to stakeholders.</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h3>TaskUs — Teammate (DoorDash Process)</h3>
+        <p><strong>Oct 2021 – July 2022</strong></p>
+        <ul>
+            <li>Resolved delivery partner queries via chat and voice.</li>
+            <li>Maintained high SLA performance in high-volume environment.</li>
+            <li>Strengthened communication, stakeholder handling & rapid issue resolution skills.</li>
+        </ul>
+    </div>
+</section>
+
+<section>
+    <h2>Core Expertise</h2>
+    <div class="card skills">
+        <span>Internal Financial Controls (IFC)</span>
+        <span>IT General Controls (ITGC)</span>
+        <span>Risk Assessment</span>
+        <span>RCM Development</span>
+        <span>SAP S/4HANA</span>
+        <span>Advanced Excel</span>
+        <span>SQL</span>
+        <span>Power BI</span>
+        <span>Process Audits</span>
+        <span>Stakeholder Management</span>
+    </div>
+</section>
+
+<section>
+    <h2>Projects</h2>
+    <div class="card">
+        <strong>ITGC Presentation:</strong> Covered Logical Access, Change Management & IT Operations.
+    </div>
+    <div class="card">
+        <strong>Business Risk Assessment – Levi’s:</strong> Evaluated financial stability, operational efficiency & strategic risks.
+    </div>
+    <div class="card">
+        <strong>Business Continuity Planning (BCP) & DR:</strong> Explained RPO, RTO & DR site classifications (Hot, Warm, Cold).
+    </div>
+</section>
+
+<section>
+    <h2>Education & Certifications</h2>
+    <div class="card">
+        <p><strong>PG Diploma in Risk Management</strong> — Global Risk Management Institute, Gurgaon (2025)</p>
+        <p><strong>B.Sc. Hospitality & Hotel Administration</strong> — IHM Dehradun (2020)</p>
+        <br>
+        <p>Certifications: IT Audit (Udemy) | ISO/IEC 27001 Lead Implementer</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <div class="card">
+        <p>Email: shivpuri.shantanu@gmail.com</p>
+        <p>Phone: +91 7817871630</p>
+        <p>Location: Indore, Madhya Pradesh</p>
+        <p>LinkedIn: <a href="https://www.linkedin.com/in/shantanu-tomar83" target="_blank">linkedin.com/in/shantanu-tomar83</a></p>
+    </div>
+</section>
+
+<footer>
+    © 2026 Shantanu Singh Tomar | Risk & IT Audit Professional
+</footer>
+
+</body>
+</html>
